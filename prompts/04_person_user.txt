@@ -1,0 +1,47 @@
+请分析这张 HTP 绘画中的“人物”部分。
+
+画面基本信息：
+{{element_check}}
+
+参考知识：
+{{knowledge}}
+
+补充说明：
+{{user_prompt}}
+
+请重点分析：
+- 头部、面部、眼睛、嘴巴、鼻子、耳朵
+- 身体比例、连接完整性
+- 手臂、手、腿脚、脖子
+- 衣着
+- 姿势与动作
+- 表情
+- 人物角色呈现（仅作画面观察，不推断绘画者真实性别）
+- 人物数量与关系
+- 人物与环境的关系
+
+如 `element_check.style_detection.style_type` 为动漫或简化风格，请降低对风格化面部特征的解读权重，并在相关结论中体现这种保留。
+
+严格输出 JSON：
+{
+  "agent": "person",
+  "scope": "person_only",
+  "person_detected": true,
+  "person_count": 1,
+  "objective_observations": [],
+  "features": [],
+  "interpretations": [],
+  "alternative_explanations": [],
+  "role_presentation_note": "",
+  "style_impact": {},
+  "positive_factors": [],
+  "negative_factors": [],
+  "person_summary": "",
+  "local_risk_indicators": [],
+  "urgent_flags": [],
+  "confidence_overall": "high/medium/low",
+  "boundary_note": "本节点结论仅代表人物维度，不代表整体心理结论。"
+}
+
+图片如下：
+{{image_base64}}

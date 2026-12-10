@@ -1,0 +1,18 @@
+{
+  "active_prompt_files": [
+    "01_precheck_system.txt",
+    "01_precheck_user.txt",
+    "02_house_system.txt",
+    "02_house_user.txt",
+    "03_tree_system.txt",
+    "03_tree_user.txt",
+    "04_person_system.txt",
+    "04_person_user.txt",
+    "05_spatial_form_system.txt",
+    "05_spatial_form_user.txt",
+    "06_adjudicator_system.txt",
+    "06_adjudicator_user.txt",
+    "07_report_system.txt",
+    "07_report_user.txt"
+  ]
+}
