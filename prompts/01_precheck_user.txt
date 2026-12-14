@@ -1,0 +1,43 @@
+请分析这张 HTP 绘画图片，完成预筛。
+
+补充说明：{{user_prompt}}
+
+请围绕以下任务输出：
+1. 房、树、人的存在情况（必须是可辨认要素，不是任意曲线）
+2. 人物数量
+3. 风格检测：动漫/写实/简化/未知
+4. 画技估计：低/中/高
+5. 全局布局：画布利用率、重心位置
+6. 明显高关注视觉线索：如人物被涂黑、悬浮/悬挂感、伤口、武器、自伤暗示、明显封闭囚禁等
+7. 是否通过前置检查：乱涂、无三要素、要素不可辨认时必须拒绝
+
+严格按以下 JSON 输出：
+{
+  "precheck_passed": true,
+  "htp_compliance": "full/partial/invalid",
+  "reject_reason": "",
+  "house_detected": true,
+  "tree_detected": true,
+  "person_detected": true,
+  "person_count": 1,
+  "element_confidence": {
+    "house": "high/medium/low",
+    "tree": "high/medium/low",
+    "person": "high/medium/low"
+  },
+  "style_detection": {
+    "style_type": "anime/realistic/simple/unknown",
+    "anime_features_detected": [],
+    "art_skill_estimate": "low/medium/high",
+    "style_note": ""
+  },
+  "global_layout": {
+    "canvas_usage": "low/medium/high",
+    "center_of_mass": "top/middle/bottom/left/right/center"
+  },
+  "urgent_visual_flags": [],
+  "precheck_summary": "一两句话说明审核结论，供用户阅读"
+}
+
+图片如下：
+{{image_base64}}

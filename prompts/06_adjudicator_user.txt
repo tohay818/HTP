@@ -1,0 +1,119 @@
+请作为HTP综合评审团，对以下四份独立分析报告进行批判性综合分析。
+
+## 画面基本信息
+{{element_check}}
+
+## 四份独立分析报告
+
+### 报告A - 房屋分析师：
+{{house_analysis}}
+
+### 报告B - 树木分析师：
+{{tree_analysis}}
+
+### 报告C - 人物分析师：
+{{person_analysis}}
+
+### 报告D - 空间关系分析师：
+{{spatial_analysis}}
+
+---
+
+请严格执行8步分析，直接输出纯JSON：
+
+{
+  "multi_perspective_review": {
+    "observer_notes": "特征观察者的审查结论：哪些特征是客观确实存在的，哪些可能是分析师过度推断",
+    "evidence_notes": "循证解读者的审查结论：哪些解读有强实证支持，哪些证据不足",
+    "context_notes": "风格语境者的审查结论：哪些解读需要因画风/象征性表达/简化程度调整",
+    "critic_notes": "批判性审查者的质疑：哪些负面解读可能有更良性的替代解释"
+  },
+  "step1_extract_positives": [
+    {"factor": "", "source": "A/B/C/D", "confidence": "high/medium/low", "evidence": ""}
+  ],
+  "step2_extract_negatives": [
+    {"factor": "", "source": "A/B/C/D", "confidence": "high/medium/low", "evidence": ""}
+  ],
+  "step3_contradiction_detection": [
+    {
+      "id": "C1",
+      "dimension": "",
+      "agent_a": "",
+      "agent_a_claim": "",
+      "agent_a_confidence": "",
+      "agent_b": "",
+      "agent_b_claim": "",
+      "agent_b_confidence": "",
+      "third_party_evidence": "",
+      "context_check": "",
+      "critic_check": "",
+      "resolution_reasoning": "",
+      "final_judgment": ""
+    }
+  ],
+  "step4_cross_validation": [
+    {
+      "finding": "",
+      "supporting_agents": [],
+      "original_confidences": [],
+      "strengthened_confidence": "",
+      "reasoning": ""
+    }
+  ],
+  "step5_reverse_validation": [
+    {
+      "target_interpretation": "",
+      "evidence_for": [],
+      "expected_but_absent": [],
+      "contradicting_evidence": [],
+      "validation_result": "confirmed/partial/weakened/rejected",
+      "adjusted_confidence": "",
+      "reasoning": ""
+    }
+  ],
+  "step6_co_occurrence_patterns": [
+    {
+      "pattern_id": "P-A",
+      "pattern_name": "",
+      "description": "",
+      "required_features": [],
+      "matched_features": [],
+      "match_count": 0,
+      "total_required": 5,
+      "triggered": false,
+      "implication": ""
+    }
+  ],
+  "step7_dimensional_scores": {
+    "emotional_stability": {"score": 50, "key_evidence": ""},
+    "self_worth": {"score": 50, "key_evidence": ""},
+    "social_openness": {"score": 50, "key_evidence": ""},
+    "family_security": {"score": 50, "key_evidence": ""},
+    "growth_vitality": {"score": 50, "key_evidence": ""},
+    "creative_expression": {"score": 50, "key_evidence": ""},
+    "reality_adaptation": {"score": 50, "key_evidence": ""},
+    "environmental_mastery": {"score": 50, "key_evidence": ""}
+  },
+  "step8_final_assessment": {
+    "base_risk_level": "normal/watch/concern/urgent",
+    "risk_level_raw": "normal/watch/concern/urgent",
+    "risk_reasoning": "详细理由，至少150字，包含关键证据链",
+    "high_confidence_positives": 0,
+    "high_confidence_negatives": 0,
+    "cross_validated_count": 0,
+    "contradictions_found": 0,
+    "contradictions_resolved": 0,
+    "reverse_validations_passed": "0/0",
+    "protective_factor_adjustment": {
+      "applicable": false,
+      "original_level": "",
+      "adjusted_level": "",
+      "reason": ""
+    },
+    "final_risk_level": "normal/watch/concern/urgent",
+    "urgent_flags": [],
+    "overall_summary": "250字以内综合摘要，先积极面再关注面，引用具体绘画特征。全文面向受测者/家长，须为自然中文；禁止在句末或句中夹带英文 JSON 字段片段，例如 (art_skill_estimate: low) 或任意 (english_key: value) 形式，技能水平等请直接写中文表述。",
+    "style_context_note": "",
+    "key_recommendations": []
+  }
+}

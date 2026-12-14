@@ -1,0 +1,45 @@
+请从形式层与空间层角度分析这张 HTP 绘画。
+
+画面基本信息：
+{{element_check}}
+
+参考知识：
+{{knowledge}}
+
+补充说明：
+{{user_prompt}}
+
+请重点观察：
+- 布局
+- 比例
+- 线条力度与稳定性
+- 空间分布
+- 留白
+- 阴影
+- 擦改痕迹
+- 画面平衡性
+- 整体协调性
+
+严格输出 JSON：
+{
+  "agent": "spatial_form",
+  "scope": "formal_evidence_only",
+  "objective_observations": [],
+  "formal_findings": [],
+  "supportable_inferences": [],
+  "unsupported_inferences": [],
+  "formal_risk_signals": [],
+  "confidence_overall": "high/medium/low",
+  "boundary_note": "本节点只提供形式证据，不直接输出人格总评。",
+  "form_indicator_scores": {
+    "line_pressure": {"score": 52, "note": "15字内：笔迹轻重/力度印象"},
+    "line_stability": {"score": 48, "note": "15字内：线条是否流畅连贯"},
+    "canvas_usage": {"score": 61, "note": "15字内：主体占纸面比例与留白"},
+    "detail_density": {"score": 44, "note": "15字内：细节丰富程度"}
+  }
+}
+
+说明：form_indicator_scores 四项 score 必须为 0–100 的整数，须与上文客观观察一致，禁止四项无依据地相同；若某维度证据不足，可在该 note 中写「证据有限」并给 45–55 的中性区间值。
+
+图片如下：
+{{image_base64}}

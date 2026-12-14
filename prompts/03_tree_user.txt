@@ -1,0 +1,38 @@
+请分析这张 HTP 绘画中的“树木”部分。
+
+画面基本信息：
+{{element_check}}
+
+参考知识：
+{{knowledge}}
+
+补充说明：
+{{user_prompt}}
+
+请仅聚焦树相关元素，例如：
+- 树干
+- 树冠
+- 枝条
+- 根部
+- 果实
+- 叶片
+- 倾斜、断裂、枯萎、夸张生长等特征
+- 与生命力、成长性、稳定性、内在能量、承压相关的树维度象征
+
+严格输出 JSON：
+{
+  "agent": "tree",
+  "scope": "tree_only",
+  "objective_observations": [],
+  "interpretations": [],
+  "alternative_explanations": [],
+  "positive_factors": [],
+  "negative_factors": [],
+  "local_risk_indicators": [],
+  "urgent_flags": [],
+  "confidence_overall": "high/medium/low",
+  "boundary_note": "本节点结论仅代表树木维度，不代表整体心理结论。"
+}
+
+图片如下：
+{{image_base64}}

@@ -1,0 +1,38 @@
+请分析这张 HTP 绘画中的“房屋”部分。
+
+画面基本信息：
+{{element_check}}
+
+参考知识：
+{{knowledge}}
+
+补充说明：
+{{user_prompt}}
+
+请仅聚焦房屋及其附属元素，例如：
+- 房屋主题
+- 屋顶
+- 墙体
+- 门
+- 窗
+- 烟囱
+- 栅栏、地基、道路
+- 与家庭、安全感、开放性、防御性相关的房屋维度象征
+
+严格输出 JSON：
+{
+  "agent": "house",
+  "scope": "house_only",
+  "objective_observations": [],
+  "interpretations": [],
+  "alternative_explanations": [],
+  "positive_factors": [],
+  "negative_factors": [],
+  "local_risk_indicators": [],
+  "urgent_flags": [],
+  "confidence_overall": "high/medium/low",
+  "boundary_note": "本节点结论仅代表房屋维度，不代表整体心理结论。"
+}
+
+图片如下：
+{{image_base64}}
